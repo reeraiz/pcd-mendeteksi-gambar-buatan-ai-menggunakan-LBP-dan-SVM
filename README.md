@@ -82,8 +82,8 @@ Temuan lain dari audit: citra FAKE punya ketajaman lebih tinggi (median variansi
 ### 1. Clone repositori
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/reeraiz/pcd-mendeteksi-gambar-buatan-ai-menggunakan-LBP-dan-SVM
+cd pcd-mendeteksi-gambar-buatan-ai-menggunakan-LBP-dan-SVM
 ```
 
 ### 2. Instal dependensi
