@@ -1,0 +1,1 @@
+# pcd-mendeteksi-gambar-buatan-ai-menggunakan-LBP-dan-SVM
